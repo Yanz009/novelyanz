@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Baca Novel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #333;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav {
+            margin: 20px 0;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+        }
+        .chapter-list {
+            margin-bottom: 20px;
+        }
+        .chapter {
+            background: #fff;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .content {
+            background: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Baca Novel</h1>
+</header>
+
+<nav>
+    <a href="#novel">Novel</a>
+    <a href="#about">Tentang</a>
+</nav>
+
+<section id="novel">
+    <h2>Judul Novel</h2>
+    <div class="chapter-list">
+        <div class="chapter"><a href="#chapter1" onclick="showChapter('chapter1')">Bab 1: Awal Perjalanan</a></div>
+        <div class="chapter"><a href="#chapter2" onclick="showChapter('chapter2')">Bab 2: Dalam Kegelapan</a></div>
+        <div class="chapter"><a href="#chapter3" onclick="showChapter('chapter3')">Bab 3: Pertemuan Tak Terduga</a></div>
+    </div>
+    
+    <div id="content" class="content">
+        <p>Silakan pilih bab untuk membaca.</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2023 Website Baca Novel. Semua Hak Dilindungi.</p>
+</footer>
+
+<script>
+    function showChapter(chapter) {
+        const content = document.getElementById('content');
+        if (chapter === 'chapter1') {
+            content.innerHTML = '<h3>Bab 1: Awal Perjalanan</h3><p>Ini adalah cerita tentang seorang pahlawan yang memulai perjalanannya.</p>';
+        } else if (chapter === 'chapter2') {
+            content.innerHTML = '<h3>Bab 2: Dalam Kegelapan</h3><p>Dia terjebak dalam kegelapan yang penuh misteri.</p>';
+        } else if (chapter === 'chapter3') {
+            content.innerHTML = '<h3>Bab 3: Pertemuan Tak Terduga</h3><p>Di dalam kegelapan, ia bertemu dengan makhluk yang tidak pernah ia duga sebelumnya.</p>';
+        }
+    }
+</script>
+
+</body>
+</html>
